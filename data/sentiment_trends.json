@@ -1,10 +1,5 @@
 [
   {
-    "timestamp": "2026-08-06T00:54:45.650727+08:00",
-    "average_sentiment": 50.0,
-    "news_count": 33
-  },
-  {
     "timestamp": "2026-08-06T02:56:35.207704+08:00",
     "average_sentiment": 50.0,
     "news_count": 60
@@ -4998,5 +4993,10 @@
     "timestamp": "2026-12-07T17:02:12.158067+08:00",
     "average_sentiment": 50.0,
     "news_count": 331
+  },
+  {
+    "timestamp": "2026-12-08T06:59:25.553550+08:00",
+    "average_sentiment": 50.0,
+    "news_count": 144
   }
 ]
